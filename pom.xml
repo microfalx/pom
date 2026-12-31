@@ -88,12 +88,12 @@
         <maven-release.version>3.3.1</maven-release.version>
         <maven-deploy.version>3.2.0</maven-deploy.version>
         <maven-site.version>3.22.0</maven-site.version>
-        <maven-surefire.version>3.6.1</maven-surefire.version>
-        <maven-failsafe.version>3.6.1</maven-failsafe.version>
-        <maven-enforcer.version>3.7.0</maven-enforcer.version>
+        <maven-surefire.version>3.7.0</maven-surefire.version>
+        <maven-failsafe.version>3.7.0</maven-failsafe.version>
+        <maven-enforcer.version>3.8.0</maven-enforcer.version>
         <maven-compiler.version>3.16.0</maven-compiler.version>
         <maven-javadoc.version>3.12.0</maven-javadoc.version>
-        <maven-source.version>3.4.0</maven-source.version>
+        <maven-source.version>3.5.0</maven-source.version>
         <maven-gpg.version>3.2.8</maven-gpg.version>
         <maven-jar.version>3.5.1</maven-jar.version>
         <maven-scm.version>2.2.1</maven-scm.version>
@@ -101,8 +101,8 @@
 
         <jacoco.version>0.8.16</jacoco.version>
         <spotbugs.version>4.10.5.0</spotbugs.version>
-        <codehaus.versions.version>2.24.0</codehaus.versions.version>
-        <codehause.buildnumber.version>3.3.1</codehause.buildnumber.version>
+        <codehaus.versions.version>2.26.0</codehaus.versions.version>
+        <codehause.buildnumber.version>3.4.1</codehause.buildnumber.version>
         <sonatype.central-publishing>0.12.0</sonatype.central-publishing>
         <jreleaser.version>1.27.0</jreleaser.version>
         <talos.version>1.0.5</talos.version>
