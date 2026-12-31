@@ -118,17 +118,13 @@
         <japicmp.version>1.1.0</japicmp.version>
 
         <!-- Spring Boot, applications set skip.spring.boot to false to build an executable JAR -->
-        <spring.boot.version>3.5.16</spring.boot.version>
+        <spring.boot.version>4.2.1</spring.boot.version>
         <spring.app.profiles/>
         <skip.spring.boot>true</skip.spring.boot>
 
         <serenity.version>5.3.10</serenity.version>
         <serenity.tags/>
     </properties>
-
-    <prerequisites>
-        <maven>3.6.3</maven>
-    </prerequisites>
 
     <developers>
         <developer>
